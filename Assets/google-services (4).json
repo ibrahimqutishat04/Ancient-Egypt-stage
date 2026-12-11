@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "762178737063",
+    "project_id": "ttttt-43547",
+    "storage_bucket": "ttttt-43547.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:762178737063:android:b2d1c132f3c0ce6094dc82",
+        "android_client_info": {
+          "package_name": "com.ssgamingunity.AncientEgyptstage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJBkNVRDwnfHX3Wv6xfOZEcqqcZbegzyk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/ASS/Scenes/m.unity
+    guid: 8723162e8e79b8440b4c03902d66194e
+  - enabled: 1
+    path: Assets/ASS/Scenes/New Scene.unity
+    guid: 66ca66aab387674488a23f46e1a6b5a9
+  - enabled: 1
+    path: Assets/ASS/Scenes/Japan Stage.unity
+    guid: 1d1ea0519ea4877449ffe0cc6b66ed9a
+  - enabled: 1
+    path: Assets/ASS/Scenes/game over.unity
+    guid: 9b7f664d5e775064283aae5c711e9618
+  - enabled: 1
+    path: Assets/ASS/Scenes/win.unity
+    guid: 4681b568e6f85a547bf1ad7940c7fb56
+  - enabled: 1
+    path: Assets/ASS/Scenes/M 1.unity
+    guid: 26693bf614e494e4da539ff2ceaccf85
+  - enabled: 1
+    path: Assets/ASS/Scenes/setting.unity
+    guid: 254bbbbc64fccc34c90ae9fc3cecdf55
+  - enabled: 1
+    path: Assets/ASS/Scenes/ask.unity
+    guid: ec7faeeb6b5068545bb07999e29ddb85
+  - enabled: 1
+    path: Assets/ASS/Scenes/ask2.unity
+    guid: 0f9c54bc0a14d5d45bd500555ceda19e
+  m_configObjects: {}
